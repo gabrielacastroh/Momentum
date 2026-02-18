@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface-50 text-surface-900 dark:bg-surface-900 dark:text-surface-100;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  ::selection {
+    @apply bg-accent-200/60 dark:bg-accent-500/30 text-surface-900 dark:text-surface-100;
+  }
+}
+
+@layer components {
+  .page-header {
+    @apply mb-section;
+  }
+  .page-title {
+    @apply text-display font-semibold tracking-tight text-surface-900 dark:text-surface-100 md:text-[2rem];
+  }
+  .page-description {
+    @apply mt-2 text-subtitle text-surface-500 dark:text-surface-400 max-w-xl;
+  }
+  .section-title {
+    @apply text-title font-semibold text-surface-900 dark:text-surface-100;
+  }
+  .section-label {
+    @apply text-overline font-medium uppercase tracking-wider text-surface-400 dark:text-surface-500;
+  }
+}
